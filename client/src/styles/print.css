@@ -1,0 +1,8 @@
+@media print {
+  :root, :root:not([data-theme="light"]) { color-scheme: light; --ground: #ffffff; --ink: #121a3e; --ink-soft: #4a5378; --alert: #b01f17; --alert-ground: #ffe1dd; }
+  .navigation, .toast-place, .no-print, .page-header-back, .app-notice { display: none !important; }
+  .app { display: block; }
+  .page { padding: 0; gap: 14px; max-width: none; }
+  body { font-size: 11pt; }
+  .vet-summary section { break-inside: avoid; }
+}

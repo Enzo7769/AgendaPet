@@ -1,0 +1,35 @@
+/* Los perros distinguen sobre todo el azul y el amarillo: de ahí salen los colores. */
+:root {
+  color-scheme: light;
+  --chart: #2146d0;
+  --ground: #ffffff;
+  --panel: #e6edff;
+  --line: #cbd6f7;
+  --ink: #121a3e;
+  --ink-soft: #4a5378;
+  --blue: #2146d0;
+  --link: #2146d0;
+  --ball: #ffd02e;
+  --on-ball: #121a3e;
+  --good: #0a5f45; --good-ground: #d5f3e7;
+  --warn: #6d4300; --warn-ground: #ffefb8;
+  --alert: #b01f17; --alert-ground: #ffe1dd;
+  --title-font: "Gabarito Variable", "Trebuchet MS", sans-serif;
+  --text-font: "Atkinson Hyperlegible Next Variable", Verdana, sans-serif;
+  --navigation-height: 68px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --collar: #2146d0; --on-collar: #ffffff;
+}
+/* Sin light-dark(): esa función no existe en celulares con más de un par de años. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --ground: #0d1433; --panel: #1b2557; --line: #35407a; --ink: #f3f5ff; --ink-soft: #b9c2e6; --link: #aebfff; --good: #93e8c8; --good-ground: #0f4738; --warn: #ffdc85; --warn-ground: #4a3805; --alert: #ffb8b0; --alert-ground: #5b1b18; --chart: #8ea6ff; }
+}
+:root[data-theme="dark"] { color-scheme: dark; --ground: #0d1433; --panel: #1b2557; --line: #35407a; --ink: #f3f5ff; --ink-soft: #b9c2e6; --link: #aebfff; --good: #93e8c8; --good-ground: #0f4738; --warn: #ffdc85; --warn-ground: #4a3805; --alert: #ffb8b0; --alert-ground: #5b1b18; --chart: #8ea6ff; }
+
+.collar-azul { --collar: #2146d0; --on-collar: #ffffff; }
+.collar-amarillo { --collar: #ffd02e; --on-collar: #121a3e; }
+.collar-rojo { --collar: #c22a2a; --on-collar: #ffffff; }
+.collar-verde { --collar: #0f6e4a; --on-collar: #ffffff; }
+.collar-morado { --collar: #6a3cc4; --on-collar: #ffffff; }
+.collar-naranjo { --collar: #f38b1f; --on-collar: #121a3e; }

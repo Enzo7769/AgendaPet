@@ -1,0 +1,14 @@
+services:
+  agendadog:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # PUBLIC_URL: https://agendadog.midominio.cl
+      TRUSTED_PROXIES: 0   # pon 1 si queda detrás de nginx o Caddy
+    volumes:
+      - agendadog-datos:/data
+
+volumes:
+  agendadog-datos:

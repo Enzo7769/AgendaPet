@@ -1,0 +1,13 @@
+{
+  "name": "agendadog-qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "qa": "node --disable-warning=ExperimentalWarning browserTour.js",
+    "qa:claude": "node claudeVersionTour.js",
+    "qa:firebase": "node firebaseTour.js"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

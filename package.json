@@ -1,0 +1,45 @@
+{
+  "name": "agendadog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Historial médico y agenda de tus perros",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n servidor,pagina \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --env-file-if-exists=.env --watch --disable-warning=ExperimentalWarning server/src/index.js",
+    "dev:client": "vite --config client/vite.config.js",
+    "build": "vite build --config client/vite.config.js",
+    "build:claude": "vite build --config client/vite.config.js --mode claude",
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/src/index.js",
+    "reset-password": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/scripts/resetPassword.js",
+    "lint": "eslint .",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.js\"",
+    "build:firebase": "vite build --config client/vite.config.js --mode firebase",
+    "firebase:publicar": "node firebase/publish.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource-variable/gabarito": "^6.0.0",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-solid": "^0.20.1",
+    "firebase": "^13.5.1",
+    "globals": "^17.15.1",
+    "lucide-solid": "^1.96.0",
+    "solid-js": "^1.9.21",
+    "vite": "^7.3.8",
+    "vite-plugin-solid": "^2.11.17"
+  },
+  "overrides": {
+    "parse5": "^8.1.1"
+  }
+}

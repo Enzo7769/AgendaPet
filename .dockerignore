@@ -1,0 +1,9 @@
+node_modules
+qa
+data
+dist
+dist-claude
+dist-firebase
+firebase
+.env
+tests
